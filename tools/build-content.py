@@ -5,8 +5,8 @@ import sys
 
 SRC = pathlib.Path(r"D:\project\project-01-website\03_blog\PACBIO学习手册\src")
 FIG = pathlib.Path(r"D:\project\project-01-website\materials\book-assets\figures")
-OUT = pathlib.Path(r"D:\project\pacbio-book\src\content\book")
-PUB = pathlib.Path(r"D:\project\pacbio-book\public")
+OUT = pathlib.Path(r"D:\project\project-02-PacBioStudyBook\src\content\book")
+PUB = pathlib.Path(r"D:\project\project-02-PacBioStudyBook\public")
 
 UPDATED = "2026-11-29"
 BASE = "/pacbio-book/"
