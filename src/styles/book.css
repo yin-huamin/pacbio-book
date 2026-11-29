@@ -1,13 +1,13 @@
 :root {
-  --paper: #fcfcfa;
-  --ink: #16181c;
-  --muted: #5a6270;
-  --line: #e6e4de;
-  --line-strong: #d5d2c9;
-  --accent: #123a5c;
-  --accent-soft: #eef2f6;
-  --warm: #8a6a3b;
-  --code-bg: #f4f4f1;
+  --paper: #ffffff;
+  --ink: #111111;
+  --muted: #555555;
+  --line: #e5e5e5;
+  --line-strong: #cfcfcf;
+  --accent: #111111;
+  --accent-soft: #f2f2f2;
+  --warm: #777777;
+  --code-bg: #f6f6f6;
   --toolbar-h: 56px;
   --sidebar-w: 360px;
   --content-w: 860px;
@@ -55,9 +55,9 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 }
 
 .toolbar .brand {
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
   font-size: 1.02rem;
-  font-weight: 650;
+  font-weight: 700;
   color: var(--ink);
   border: none;
   white-space: nowrap;
@@ -155,11 +155,11 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 }
 
 .content h1 {
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
   font-size: clamp(1.9rem, 3vw, 2.4rem);
   line-height: 1.3;
-  font-weight: 650;
-  letter-spacing: -0.01em;
+  font-weight: 700;
+  letter-spacing: 0;
   margin: 0 0 6px;
 }
 
@@ -172,9 +172,9 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 }
 
 .content h2 {
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
   font-size: 1.65rem;
-  font-weight: 650;
+  font-weight: 700;
   line-height: 1.4;
   margin: 2.8rem 0 0.8rem;
   padding-bottom: 0.3em;
@@ -182,13 +182,13 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 }
 
 .content h3 {
-  font-family: var(--font-serif);
+  font-family: var(--font-sans);
   font-size: 1.35rem;
-  font-weight: 650;
+  font-weight: 700;
   line-height: 1.45;
   margin: 2.2rem 0 0.6rem;
   padding-left: 12px;
-  border-left: 4px solid var(--accent);
+  border-left: 2px solid var(--accent);
 }
 
 .content h4 { font-size: 1.1rem; font-weight: 650; margin: 1.8rem 0 0.4rem; }
@@ -305,7 +305,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 #search-dialog::backdrop { background: rgba(22, 24, 28, 0.35); }
 #search-inner { padding: 22px 22px 10px; }
 #search-dialog h2 { margin: 0 0 14px; font-size: 1rem; font-family: var(--font-sans); letter-spacing: 0.06em; color: var(--muted); }
-#search { --pagefind-ui-font: var(--font-sans); }
+#search { --pagefind-ui-font: var(--font-sans); --pagefind-ui-primary: #111111; --pagefind-ui-text: #111111; --pagefind-ui-background: #ffffff; --pagefind-ui-border: #e5e5e5; --pagefind-ui-tag: #f2f2f2; }
 #search-close {
   position: absolute; top: 10px; right: 12px;
   border: 0; background: transparent; font-size: 1.2rem; color: var(--muted); cursor: pointer;
