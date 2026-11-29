@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 460" width="960" height="460" font-family="Microsoft YaHei, Noto Sans SC, PingFang SC, sans-serif">
+<rect width="960" height="460" fill="#ffffff"/>
+<text x="480.0" y="38.0" font-size="19" fill="#123a5c" text-anchor="middle" font-weight="bold">CCS 数据链路</text>
+<rect x="20.0" y="120.0" width="160.0" height="120.0" rx="10" fill="#ffffff" stroke="#c9d4df" stroke-width="1.6" opacity="1"/>
+<text x="100.0" y="152.0" font-size="14.5" fill="#123a5c" text-anchor="middle" font-weight="bold">荧光电影</text>
+<text x="100.0" y="180.0" font-size="11.5" fill="#8a99a8" text-anchor="middle" font-weight="normal">每个 ZMW</text>
+<text x="100.0" y="202.0" font-size="11.5" fill="#8a99a8" text-anchor="middle" font-weight="normal">一段视频</text>
+<line x1="182.0" y1="180.0" x2="192.5" y2="180.0" stroke="#8a99a8" stroke-width="2.2"/><polygon points="201.0,180.0 191.0,175.8 191.0,184.2" fill="#8a99a8"/>
+<rect x="205.0" y="120.0" width="160.0" height="120.0" rx="10" fill="#ffffff" stroke="#c9d4df" stroke-width="1.6" opacity="1"/>
+<text x="285.0" y="152.0" font-size="14.5" fill="#123a5c" text-anchor="middle" font-weight="bold">碱基识别</text>
+<text x="285.0" y="180.0" font-size="11.5" fill="#8a99a8" text-anchor="middle" font-weight="normal">basecaller</text>
+<text x="285.0" y="202.0" font-size="11.5" fill="#8a99a8" text-anchor="middle" font-weight="normal">输出 IPD / pw</text>
+<line x1="367.0" y1="180.0" x2="377.5" y2="180.0" stroke="#8a99a8" stroke-width="2.2"/><polygon points="386.0,180.0 376.0,175.8 376.0,184.2" fill="#8a99a8"/>
+<rect x="390.0" y="120.0" width="160.0" height="120.0" rx="10" fill="#ffffff" stroke="#c9d4df" stroke-width="1.6" opacity="1"/>
+<text x="470.0" y="152.0" font-size="14.5" fill="#123a5c" text-anchor="middle" font-weight="bold">subreads</text>
+<text x="470.0" y="180.0" font-size="11.5" fill="#8a99a8" text-anchor="middle" font-weight="normal">每个 pass</text>
+<text x="470.0" y="202.0" font-size="11.5" fill="#8a99a8" text-anchor="middle" font-weight="normal">一条记录</text>
+<line x1="552.0" y1="180.0" x2="562.5" y2="180.0" stroke="#8a99a8" stroke-width="2.2"/><polygon points="571.0,180.0 561.0,175.8 561.0,184.2" fill="#8a99a8"/>
+<rect x="575.0" y="120.0" width="160.0" height="120.0" rx="10" fill="#ffffff" stroke="#c9d4df" stroke-width="1.6" opacity="1"/>
+<text x="655.0" y="152.0" font-size="14.5" fill="#123a5c" text-anchor="middle" font-weight="bold">一致性校正</text>
+<text x="655.0" y="180.0" font-size="11.5" fill="#8a99a8" text-anchor="middle" font-weight="normal">比对 · 共识</text>
+<text x="655.0" y="202.0" font-size="11.5" fill="#8a99a8" text-anchor="middle" font-weight="normal">估 QV</text>
+<line x1="737.0" y1="180.0" x2="747.5" y2="180.0" stroke="#8a99a8" stroke-width="2.2"/><polygon points="756.0,180.0 746.0,175.8 746.0,184.2" fill="#8a99a8"/>
+<rect x="760.0" y="120.0" width="160.0" height="120.0" rx="10" fill="#ffffff" stroke="#c9d4df" stroke-width="1.6" opacity="1"/>
+<text x="840.0" y="152.0" font-size="14.5" fill="#123a5c" text-anchor="middle" font-weight="bold">过滤</text>
+<text x="840.0" y="180.0" font-size="11.5" fill="#8a99a8" text-anchor="middle" font-weight="normal">rq ≥ 0.99</text>
+<text x="840.0" y="202.0" font-size="11.5" fill="#8a99a8" text-anchor="middle" font-weight="normal">HiFi</text>
+<line x1="840.0" y1="244.0" x2="805.9" y2="279.8" stroke="#2a9d8f" stroke-width="2.2"/><polygon points="800.0,286.0 809.9,281.7 803.9,275.9" fill="#2a9d8f"/>
+<line x1="840.0" y1="244.0" x2="874.1" y2="279.8" stroke="#e76f51" stroke-width="2.2"/><polygon points="880.0,286.0 876.1,275.9 870.1,281.7" fill="#e76f51"/>
+<rect x="620.0" y="292.0" width="200.0" height="46.0" rx="8" fill="#e6f4f1" stroke="#2a9d8f" stroke-width="1.2" opacity="1"/>
+<text x="720.0" y="321.0" font-size="12.5" fill="#2a9d8f" text-anchor="middle" font-weight="bold">hifi_reads.bam</text>
+<rect x="840.0" y="292.0" width="106.0" height="46.0" rx="8" fill="#fbebe6" stroke="#e76f51" stroke-width="1.2" opacity="1"/>
+<text x="893.0" y="321.0" font-size="12" fill="#e76f51" text-anchor="middle" font-weight="bold">fail_reads</text>
+<text x="480.0" y="390.0" font-size="12.5" fill="#8a99a8" text-anchor="middle" font-weight="normal">新仪器（Sequel IIe / Revio / Vega）在机上完成整条链路；</text>
+<text x="480.0" y="414.0" font-size="12.5" fill="#e76f51" text-anchor="middle" font-weight="normal">手动跑 ccs 时，记得加 --hifi-kinetics，否则没有动力学标签。</text>
+</svg>

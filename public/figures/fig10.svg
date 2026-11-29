@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480" font-family="Microsoft YaHei, Noto Sans SC, PingFang SC, sans-serif">
+<rect width="960" height="480" fill="#ffffff"/>
+<text x="480.0" y="36.0" font-size="18" fill="#123a5c" text-anchor="middle" font-weight="bold">一条 read 上的标签，与 MM/ML 的编码</text>
+<rect x="60.0" y="60.0" width="840.0" height="34.0" rx="5" fill="#dceaf7" stroke="#9db8d2" stroke-width="1.4" opacity="1"/>
+<text x="480.0" y="83.0" font-size="12.5" fill="#123a5c" text-anchor="middle" font-weight="normal">SEQ（共识序列，方向 5' → 3'）</text>
+<rect x="60.0" y="108.0" width="66.0" height="30.0" rx="6" fill="#eef4fa" stroke="#c3d3e2" stroke-width="1" opacity="1"/>
+<text x="93.0" y="128.0" font-size="12.5" fill="#2f6fa8" text-anchor="middle" font-weight="bold">rq</text>
+<rect x="138.0" y="108.0" width="66.0" height="30.0" rx="6" fill="#eef4fa" stroke="#c3d3e2" stroke-width="1" opacity="1"/>
+<text x="171.0" y="128.0" font-size="12.5" fill="#2f6fa8" text-anchor="middle" font-weight="bold">np</text>
+<rect x="216.0" y="108.0" width="66.0" height="30.0" rx="6" fill="#eef4fa" stroke="#c3d3e2" stroke-width="1" opacity="1"/>
+<text x="249.0" y="128.0" font-size="12.5" fill="#2f6fa8" text-anchor="middle" font-weight="bold">ec</text>
+<rect x="294.0" y="108.0" width="66.0" height="30.0" rx="6" fill="#eef4fa" stroke="#c3d3e2" stroke-width="1" opacity="1"/>
+<text x="327.0" y="128.0" font-size="12.5" fill="#2f6fa8" text-anchor="middle" font-weight="bold">fi</text>
+<rect x="372.0" y="108.0" width="66.0" height="30.0" rx="6" fill="#eef4fa" stroke="#c3d3e2" stroke-width="1" opacity="1"/>
+<text x="405.0" y="128.0" font-size="12.5" fill="#2f6fa8" text-anchor="middle" font-weight="bold">fp</text>
+<rect x="450.0" y="108.0" width="66.0" height="30.0" rx="6" fill="#eef4fa" stroke="#c3d3e2" stroke-width="1" opacity="1"/>
+<text x="483.0" y="128.0" font-size="12.5" fill="#2f6fa8" text-anchor="middle" font-weight="bold">ri</text>
+<rect x="528.0" y="108.0" width="66.0" height="30.0" rx="6" fill="#eef4fa" stroke="#c3d3e2" stroke-width="1" opacity="1"/>
+<text x="561.0" y="128.0" font-size="12.5" fill="#2f6fa8" text-anchor="middle" font-weight="bold">rp</text>
+<rect x="606.0" y="108.0" width="66.0" height="30.0" rx="6" fill="#eef4fa" stroke="#c3d3e2" stroke-width="1" opacity="1"/>
+<text x="639.0" y="128.0" font-size="12.5" fill="#2f6fa8" text-anchor="middle" font-weight="bold">fn</text>
+<rect x="684.0" y="108.0" width="66.0" height="30.0" rx="6" fill="#eef4fa" stroke="#c3d3e2" stroke-width="1" opacity="1"/>
+<text x="717.0" y="128.0" font-size="12.5" fill="#2f6fa8" text-anchor="middle" font-weight="bold">rn</text>
+<rect x="762.0" y="108.0" width="66.0" height="30.0" rx="6" fill="#eef4fa" stroke="#c3d3e2" stroke-width="1" opacity="1"/>
+<text x="795.0" y="128.0" font-size="12.5" fill="#2f6fa8" text-anchor="middle" font-weight="bold">sn</text>
+<rect x="840.0" y="108.0" width="66.0" height="30.0" rx="6" fill="#eef4fa" stroke="#c3d3e2" stroke-width="1" opacity="1"/>
+<text x="873.0" y="128.0" font-size="12.5" fill="#2f6fa8" text-anchor="middle" font-weight="bold">zm</text>
+<text x="60.0" y="166.0" font-size="11.5" fill="#8a99a8" text-anchor="start" font-weight="normal">动力学标签（fi/fp/ri/rp）只在 ccs --hifi-kinetics 或仪器开启时存在</text>
+<rect x="66.0" y="196.0" width="54.0" height="34.0" rx="6" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1" opacity="1"/>
+<text x="93.0" y="218.0" font-size="11" fill="#8a99a8" text-anchor="middle" font-weight="normal">C1</text>
+<rect x="154.0" y="196.0" width="54.0" height="34.0" rx="6" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1" opacity="1"/>
+<text x="181.0" y="218.0" font-size="11" fill="#8a99a8" text-anchor="middle" font-weight="normal">C2</text>
+<rect x="242.0" y="196.0" width="54.0" height="34.0" rx="6" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1" opacity="1"/>
+<text x="269.0" y="218.0" font-size="11" fill="#8a99a8" text-anchor="middle" font-weight="normal">C3</text>
+<rect x="330.0" y="196.0" width="54.0" height="34.0" rx="6" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1" opacity="1"/>
+<text x="357.0" y="218.0" font-size="11" fill="#8a99a8" text-anchor="middle" font-weight="normal">C4</text>
+<rect x="418.0" y="196.0" width="54.0" height="34.0" rx="6" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1" opacity="1"/>
+<text x="445.0" y="218.0" font-size="11" fill="#8a99a8" text-anchor="middle" font-weight="normal">C5</text>
+<rect x="506.0" y="196.0" width="54.0" height="34.0" rx="6" fill="#2a9d8f" stroke="#c9d4df" stroke-width="1" opacity="1"/>
+<text x="533.0" y="218.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">C6</text>
+<rect x="594.0" y="196.0" width="54.0" height="34.0" rx="6" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1" opacity="1"/>
+<text x="621.0" y="218.0" font-size="11" fill="#8a99a8" text-anchor="middle" font-weight="normal">C7</text>
+<rect x="682.0" y="196.0" width="54.0" height="34.0" rx="6" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1" opacity="1"/>
+<text x="709.0" y="218.0" font-size="11" fill="#8a99a8" text-anchor="middle" font-weight="normal">C8</text>
+<rect x="770.0" y="196.0" width="54.0" height="34.0" rx="6" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1" opacity="1"/>
+<text x="797.0" y="218.0" font-size="11" fill="#8a99a8" text-anchor="middle" font-weight="normal">C9</text>
+<rect x="858.0" y="196.0" width="54.0" height="34.0" rx="6" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1" opacity="1"/>
+<text x="885.0" y="218.0" font-size="11" fill="#8a99a8" text-anchor="middle" font-weight="normal">C10</text>
+<rect x="66.0" y="252.0" width="54.0" height="34.0" rx="6" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1" opacity="1"/>
+<text x="93.0" y="274.0" font-size="11" fill="#8a99a8" text-anchor="middle" font-weight="normal">C11</text>
+<rect x="154.0" y="252.0" width="54.0" height="34.0" rx="6" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1" opacity="1"/>
+<text x="181.0" y="274.0" font-size="11" fill="#8a99a8" text-anchor="middle" font-weight="normal">C12</text>
+<rect x="242.0" y="252.0" width="54.0" height="34.0" rx="6" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1" opacity="1"/>
+<text x="269.0" y="274.0" font-size="11" fill="#8a99a8" text-anchor="middle" font-weight="normal">C13</text>
+<rect x="330.0" y="252.0" width="54.0" height="34.0" rx="6" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1" opacity="1"/>
+<text x="357.0" y="274.0" font-size="11" fill="#8a99a8" text-anchor="middle" font-weight="normal">C14</text>
+<rect x="418.0" y="252.0" width="54.0" height="34.0" rx="6" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1" opacity="1"/>
+<text x="445.0" y="274.0" font-size="11" fill="#8a99a8" text-anchor="middle" font-weight="normal">C15</text>
+<rect x="506.0" y="252.0" width="54.0" height="34.0" rx="6" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1" opacity="1"/>
+<text x="533.0" y="274.0" font-size="11" fill="#8a99a8" text-anchor="middle" font-weight="normal">C16</text>
+<rect x="594.0" y="252.0" width="54.0" height="34.0" rx="6" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1" opacity="1"/>
+<text x="621.0" y="274.0" font-size="11" fill="#8a99a8" text-anchor="middle" font-weight="normal">C17</text>
+<rect x="682.0" y="252.0" width="54.0" height="34.0" rx="6" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1" opacity="1"/>
+<text x="709.0" y="274.0" font-size="11" fill="#8a99a8" text-anchor="middle" font-weight="normal">C18</text>
+<rect x="770.0" y="252.0" width="54.0" height="34.0" rx="6" fill="#2a9d8f" stroke="#c9d4df" stroke-width="1" opacity="1"/>
+<text x="797.0" y="274.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">C19</text>
+<rect x="858.0" y="252.0" width="54.0" height="34.0" rx="6" fill="#2a9d8f" stroke="#c9d4df" stroke-width="1" opacity="1"/>
+<text x="885.0" y="274.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">C20</text>
+<rect x="60.0" y="300.0" width="840.0" height="120.0" rx="10" fill="#faf6ef" stroke="#e8d9c5" stroke-width="1.2" opacity="1"/>
+<text x="80.0" y="330.0" font-size="15" fill="#8a3b1a" text-anchor="start" font-weight="bold">MM:Z:C+m,5,12,0;</text>
+<text x="80.0" y="360.0" font-size="12.5" fill="#1f2a37" text-anchor="start" font-weight="normal">① 跳过 5 个未修饰 C → 第 6 个 C 被修饰</text>
+<text x="80.0" y="384.0" font-size="12.5" fill="#1f2a37" text-anchor="start" font-weight="normal">② 再跳过 12 个 → 第 19 个 C 被修饰</text>
+<text x="80.0" y="408.0" font-size="12.5" fill="#1f2a37" text-anchor="start" font-weight="normal">③ 跳过 0 个 → 紧接着的第 20 个 C 也被修饰</text>
+<text x="600.0" y="330.0" font-size="14" fill="#8a3b1a" text-anchor="start" font-weight="bold">ML:B:C,204,88,255;</text>
+<text x="600.0" y="360.0" font-size="12" fill="#8a99a8" text-anchor="start" font-weight="normal">三个概率，与三个位点一一对应</text>
+<text x="600.0" y="384.0" font-size="12" fill="#8a99a8" text-anchor="start" font-weight="normal">204/256 ≈ 0.80</text>
+<text x="600.0" y="408.0" font-size="12" fill="#8a99a8" text-anchor="start" font-weight="normal">MN:i,150;  ← 写 MM 时 SEQ 的长度</text>
+<text x="480.0" y="456.0" font-size="12.5" fill="#e76f51" text-anchor="middle" font-weight="normal">解码前提：比对不能硬裁剪（pbmm2 或 minimap2 -Y）</text>
+</svg>

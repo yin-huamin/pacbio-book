@@ -1,0 +1,38 @@
+---
+import { getCollection, render } from 'astro:content';
+import BookLayout from '../layouts/BookLayout.astro';
+
+export async function getStaticPaths() {
+  const entries = (await getCollection('book')).sort((a, b) => a.data.order - b.data.order);
+  return entries.map((entry, index) => ({
+    params: { slug: entry.id },
+    props: {
+      entry,
+      prev: index > 0 ? entries[index - 1] : null,
+      next: index < entries.length - 1 ? entries[index + 1] : null,
+    },
+  }));
+}
+
+const { entry, prev, next } = Astro.props;
+const chapters = (await getCollection('book'))
+  .sort((a, b) => a.data.order - b.data.order)
+  .map((item) => ({ id: item.id, label: item.data.label, name: item.data.name }));
+const { Content, headings } = await render(entry);
+const toChapter = (item: (typeof chapters)[number] | null) =>
+  item ? { id: item.id, label: item.label, name: item.name } : null;
+---
+
+<BookLayout
+  chapters={chapters}
+  currentId={entry.id}
+  headings={headings}
+  prev={toChapter(prev ? { id: prev.id, label: prev.data.label, name: prev.data.name } : null)}
+  next={toChapter(next ? { id: next.id, label: next.data.label, name: next.data.name } : null)}
+  title={`${entry.data.label} ${entry.data.name}`.trim()}
+>
+  <p class="chapter-label">{entry.data.label}</p>
+  <h1>{entry.data.name}</h1>
+  {entry.data.updated && <p class="chapter-updated">最后修改：{entry.data.updated}</p>}
+  <Content />
+</BookLayout>

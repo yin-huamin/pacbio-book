@@ -1,0 +1,47 @@
+---
+import { getCollection } from 'astro:content';
+import BookLayout from '../layouts/BookLayout.astro';
+import { BOOK } from '../data/site';
+
+const B = import.meta.env.BASE_URL;
+const chapters = (await getCollection('book'))
+  .sort((a, b) => a.data.order - b.data.order)
+  .map((entry) => ({ id: entry.id, label: entry.data.label, name: entry.data.name }));
+const main = chapters.filter((c) => c.id !== 'appendix');
+const first = main.find((c) => c.id !== 'intro') ?? main[0];
+---
+
+<BookLayout chapters={chapters}>
+  <p class="chapter-label">中文技术手册</p>
+  <h1>{BOOK.title}</h1>
+  <p class="chapter-updated">{BOOK.subtitle}　·　{BOOK.author}　·　最后更新 {BOOK.updated}</p>
+
+  <p>{BOOK.description}</p>
+  <p>写给已经会用 Linux、跑过二代测序比对与变异检测，但第一次面对 PacBio 下机数据的读者。全书的四步主线是：提 DNA → 建库 → 测序 → 分析；后半部分把重点放在从动力学信号里 call 甲基化。</p>
+  <p><a href={`${B}${first.id}/`}>开始阅读</a></p>
+
+  <h2>全书章节</h2>
+  <ol>
+    {
+      main.map((chapter) => (
+        <li>
+          <a href={`${B}${chapter.id}/`}>
+            {chapter.label} {chapter.name}
+          </a>
+        </li>
+      ))
+    }
+  </ol>
+
+  <h2>附录</h2>
+  <p>
+    <a href={`${B}appendix/`}>速查表、术语与常见问题</a>
+  </p>
+
+  <h2>阅读建议</h2>
+  <ul>
+    <li><strong>30 分钟速览</strong>：第 2 章（平台）→ 第 3 章（CLR/CCS）→ 第 9 章（数据类型）→ 第 11 章（甲基化流程）。</li>
+    <li><strong>完整精读</strong>：按顺序读，第 1–4 章打概念基础，第 5–7 章讲湿实验，第 8–10 章讲数据与格式，第 11–12 章讲甲基化。</li>
+    <li><strong>只为甲基化而来</strong>：第 3、9、10、11、12 章，其余按需查。</li>
+  </ul>
+</BookLayout>

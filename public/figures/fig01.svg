@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480" font-family="Microsoft YaHei, Noto Sans SC, PingFang SC, sans-serif">
+<rect width="960" height="480" fill="#ffffff"/>
+<text x="500.0" y="40.0" font-size="20" fill="#123a5c" text-anchor="middle" font-weight="bold">从一管 DNA 到一张图：PacBio 的四步流程</text>
+<text x="300.0" y="72.0" font-size="13" fill="#2a9d8f" text-anchor="middle" font-weight="normal">湿实验 · 第 5–7 章</text>
+<text x="830.0" y="72.0" font-size="13" fill="#2a9d8f" text-anchor="middle" font-weight="normal">干实验 · 第 8–12 章</text>
+<line x1="90.0" y1="88.0" x2="510.0" y2="88.0" stroke="#8fc7c0" stroke-width="1.4"/>
+<line x1="90.0" y1="82.0" x2="90.0" y2="90.0" stroke="#8fc7c0" stroke-width="1.4"/>
+<line x1="510.0" y1="82.0" x2="510.0" y2="90.0" stroke="#8fc7c0" stroke-width="1.4"/>
+<line x1="690.0" y1="88.0" x2="930.0" y2="88.0" stroke="#8fc7c0" stroke-width="1.4"/>
+<line x1="690.0" y1="82.0" x2="690.0" y2="90.0" stroke="#8fc7c0" stroke-width="1.4"/>
+<line x1="930.0" y1="82.0" x2="930.0" y2="90.0" stroke="#8fc7c0" stroke-width="1.4"/>
+<rect x="30.0" y="110.0" width="205.0" height="190.0" rx="12" fill="#ffffff" stroke="#c9d4df" stroke-width="1.6" opacity="1"/>
+<circle cx="56.0" cy="140.0" r="15.0" fill="#2f6fa8" stroke="none" stroke-width="1.5"/>
+<text x="56.0" y="145.0" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">1</text>
+<text x="82.0" y="146.0" font-size="17" fill="#123a5c" text-anchor="start" font-weight="bold">提 DNA</text>
+<text x="50.0" y="190.0" font-size="13" fill="#1f2a37" text-anchor="start" font-weight="normal">· 裂解、纯化</text>
+<text x="50.0" y="216.0" font-size="13" fill="#1f2a37" text-anchor="start" font-weight="normal">· 避免机械剪切</text>
+<text x="50.0" y="242.0" font-size="13" fill="#1f2a37" text-anchor="start" font-weight="normal">· 目标 >50 kb</text>
+<rect x="30.0" y="330.0" width="205.0" height="56.0" rx="8" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1.6" opacity="1"/>
+<text x="132.0" y="352.0" font-size="11" fill="#8a99a8" text-anchor="middle" font-weight="normal">产出</text>
+<text x="132.0" y="372.0" font-size="12.5" fill="#123a5c" text-anchor="middle" font-weight="bold">HMW DNA</text>
+<rect x="262.0" y="110.0" width="205.0" height="190.0" rx="12" fill="#ffffff" stroke="#c9d4df" stroke-width="1.6" opacity="1"/>
+<circle cx="288.0" cy="140.0" r="15.0" fill="#2a9d8f" stroke="none" stroke-width="1.5"/>
+<text x="288.0" y="145.0" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">2</text>
+<text x="314.0" y="146.0" font-size="17" fill="#123a5c" text-anchor="start" font-weight="bold">建库</text>
+<text x="282.0" y="190.0" font-size="13" fill="#1f2a37" text-anchor="start" font-weight="normal">· 片段化（可选）</text>
+<text x="282.0" y="216.0" font-size="13" fill="#1f2a37" text-anchor="start" font-weight="normal">· 接 SMRTbell 接头</text>
+<text x="282.0" y="242.0" font-size="13" fill="#1f2a37" text-anchor="start" font-weight="normal">· barcode 混样</text>
+<rect x="262.0" y="330.0" width="205.0" height="56.0" rx="8" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1.6" opacity="1"/>
+<text x="364.0" y="352.0" font-size="11" fill="#8a99a8" text-anchor="middle" font-weight="normal">产出</text>
+<text x="364.0" y="372.0" font-size="12.5" fill="#123a5c" text-anchor="middle" font-weight="bold">文库（SMRTbell 环）</text>
+<rect x="494.0" y="110.0" width="205.0" height="190.0" rx="12" fill="#ffffff" stroke="#c9d4df" stroke-width="1.6" opacity="1"/>
+<circle cx="520.0" cy="140.0" r="15.0" fill="#e76f51" stroke="none" stroke-width="1.5"/>
+<text x="520.0" y="145.0" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">3</text>
+<text x="546.0" y="146.0" font-size="17" fill="#123a5c" text-anchor="start" font-weight="bold">测序</text>
+<text x="514.0" y="190.0" font-size="13" fill="#1f2a37" text-anchor="start" font-weight="normal">· SMRT cell 上机</text>
+<text x="514.0" y="216.0" font-size="13" fill="#1f2a37" text-anchor="start" font-weight="normal">· 实时碱基识别</text>
+<text x="514.0" y="242.0" font-size="13" fill="#1f2a37" text-anchor="start" font-weight="normal">· 记录 IPD / pw</text>
+<rect x="494.0" y="330.0" width="205.0" height="56.0" rx="8" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1.6" opacity="1"/>
+<text x="596.0" y="352.0" font-size="11" fill="#8a99a8" text-anchor="middle" font-weight="normal">产出</text>
+<text x="596.0" y="372.0" font-size="12.5" fill="#123a5c" text-anchor="middle" font-weight="bold">subreads / hifi_reads</text>
+<rect x="726.0" y="110.0" width="205.0" height="190.0" rx="12" fill="#ffffff" stroke="#c9d4df" stroke-width="1.6" opacity="1"/>
+<circle cx="752.0" cy="140.0" r="15.0" fill="#123a5c" stroke="none" stroke-width="1.5"/>
+<text x="752.0" y="145.0" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">4</text>
+<text x="778.0" y="146.0" font-size="17" fill="#123a5c" text-anchor="start" font-weight="bold">分析</text>
+<text x="746.0" y="190.0" font-size="13" fill="#1f2a37" text-anchor="start" font-weight="normal">· 比对（pbmm2）</text>
+<text x="746.0" y="216.0" font-size="13" fill="#1f2a37" text-anchor="start" font-weight="normal">· 变异 / 组装</text>
+<text x="746.0" y="242.0" font-size="13" fill="#1f2a37" text-anchor="start" font-weight="normal">· 甲基化 calling</text>
+<rect x="726.0" y="330.0" width="205.0" height="56.0" rx="8" fill="#f4f7fa" stroke="#c9d4df" stroke-width="1.6" opacity="1"/>
+<text x="828.0" y="352.0" font-size="11" fill="#8a99a8" text-anchor="middle" font-weight="normal">产出</text>
+<text x="828.0" y="372.0" font-size="12.5" fill="#123a5c" text-anchor="middle" font-weight="bold">VCF / GFF / BED</text>
+<line x1="237.0" y1="205.0" x2="247.5" y2="205.0" stroke="#8a99a8" stroke-width="2.4"/><polygon points="256.0,205.0 246.0,200.8 246.0,209.2" fill="#8a99a8"/>
+<line x1="469.0" y1="205.0" x2="479.5" y2="205.0" stroke="#8a99a8" stroke-width="2.4"/><polygon points="488.0,205.0 478.0,200.8 478.0,209.2" fill="#8a99a8"/>
+<line x1="701.0" y1="205.0" x2="711.5" y2="205.0" stroke="#8a99a8" stroke-width="2.4"/><polygon points="720.0,205.0 710.0,200.8 710.0,209.2" fill="#8a99a8"/>
+<text x="500.0" y="445.0" font-size="13" fill="#8a99a8" text-anchor="middle" font-weight="normal">长 read 的上限由第 1 步决定；甲基化的成败由第 3 步的 kinetics 决定。</text>
+</svg>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" font-family="Microsoft YaHei, Noto Sans SC, PingFang SC, sans-serif">
+<rect width="960" height="500" fill="#ffffff"/>
+<text x="480.0" y="38.0" font-size="19" fill="#123a5c" text-anchor="middle" font-weight="bold">下机数据与文件产物</text>
+<text x="150.0" y="82.0" font-size="12" fill="#8a99a8" text-anchor="start" font-weight="bold">产生者</text>
+<text x="420.0" y="82.0" font-size="12" fill="#8a99a8" text-anchor="start" font-weight="bold">文件</text>
+<text x="740.0" y="82.0" font-size="12" fill="#8a99a8" text-anchor="start" font-weight="bold">用途</text>
+<rect x="60.0" y="100.0" width="190.0" height="40.0" rx="8" fill="#f4f7fa" stroke="#e1e8ef" stroke-width="1" opacity="1"/>
+<text x="155.0" y="125.0" font-size="11.5" fill="#8a99a8" text-anchor="middle" font-weight="normal">仪器 / ccs</text>
+<rect x="300.0" y="100.0" width="240.0" height="40.0" rx="8" fill="#eef4fa" stroke="#c3d3e2" stroke-width="1" opacity="1"/>
+<text x="420.0" y="125.0" font-size="11.5" fill="#123a5c" text-anchor="middle" font-weight="bold">hifi_reads.bam</text>
+<rect x="590.0" y="100.0" width="300.0" height="40.0" rx="8" fill="#ffffff" stroke="#e1e8ef" stroke-width="1" opacity="1"/>
+<text x="740.0" y="125.0" font-size="11.5" fill="#1f2a37" text-anchor="middle" font-weight="normal">比对、变异、组装、甲基化</text>
+<line x1="252.0" y1="120.0" x2="290.1" y2="120.0" stroke="#c9d4df" stroke-width="1.6"/><polygon points="296.0,120.0 289.0,117.1 289.0,122.9" fill="#c9d4df"/>
+<line x1="542.0" y1="120.0" x2="580.0" y2="120.0" stroke="#c9d4df" stroke-width="1.6"/><polygon points="586.0,120.0 579.0,117.1 579.0,122.9" fill="#c9d4df"/>
+<rect x="60.0" y="158.0" width="190.0" height="40.0" rx="8" fill="#f4f7fa" stroke="#e1e8ef" stroke-width="1" opacity="1"/>
+<text x="155.0" y="183.0" font-size="11.5" fill="#8a99a8" text-anchor="middle" font-weight="normal">仪器 / ccs</text>
+<rect x="300.0" y="158.0" width="240.0" height="40.0" rx="8" fill="#eef4fa" stroke="#c3d3e2" stroke-width="1" opacity="1"/>
+<text x="420.0" y="183.0" font-size="11.5" fill="#123a5c" text-anchor="middle" font-weight="bold">fail_reads.bam</text>
+<rect x="590.0" y="158.0" width="300.0" height="40.0" rx="8" fill="#ffffff" stroke="#e1e8ef" stroke-width="1" opacity="1"/>
+<text x="740.0" y="183.0" font-size="11.5" fill="#1f2a37" text-anchor="middle" font-weight="normal">质控：失败原因分布</text>
+<line x1="252.0" y1="178.0" x2="290.1" y2="178.0" stroke="#c9d4df" stroke-width="1.6"/><polygon points="296.0,178.0 289.0,175.1 289.0,180.9" fill="#c9d4df"/>
+<line x1="542.0" y1="178.0" x2="580.0" y2="178.0" stroke="#c9d4df" stroke-width="1.6"/><polygon points="586.0,178.0 579.0,175.1 579.0,180.9" fill="#c9d4df"/>
+<rect x="60.0" y="216.0" width="190.0" height="40.0" rx="8" fill="#f4f7fa" stroke="#e1e8ef" stroke-width="1" opacity="1"/>
+<text x="155.0" y="241.0" font-size="11.5" fill="#8a99a8" text-anchor="middle" font-weight="normal">仪器</text>
+<rect x="300.0" y="216.0" width="240.0" height="40.0" rx="8" fill="#eef4fa" stroke="#c3d3e2" stroke-width="1" opacity="1"/>
+<text x="420.0" y="241.0" font-size="11.5" fill="#123a5c" text-anchor="middle" font-weight="bold">subreads.bam（老数据）</text>
+<rect x="590.0" y="216.0" width="300.0" height="40.0" rx="8" fill="#ffffff" stroke="#e1e8ef" stroke-width="1" opacity="1"/>
+<text x="740.0" y="241.0" font-size="11.5" fill="#1f2a37" text-anchor="middle" font-weight="normal">CLR 甲基化（ipdSummary）</text>
+<line x1="252.0" y1="236.0" x2="290.1" y2="236.0" stroke="#c9d4df" stroke-width="1.6"/><polygon points="296.0,236.0 289.0,233.1 289.0,238.9" fill="#c9d4df"/>
+<line x1="542.0" y1="236.0" x2="580.0" y2="236.0" stroke="#c9d4df" stroke-width="1.6"/><polygon points="586.0,236.0 579.0,233.1 579.0,238.9" fill="#c9d4df"/>
+<rect x="60.0" y="274.0" width="190.0" height="40.0" rx="8" fill="#f4f7fa" stroke="#e1e8ef" stroke-width="1" opacity="1"/>
+<text x="155.0" y="299.0" font-size="11.5" fill="#8a99a8" text-anchor="middle" font-weight="normal">仪器</text>
+<rect x="300.0" y="274.0" width="240.0" height="40.0" rx="8" fill="#eef4fa" stroke="#c3d3e2" stroke-width="1" opacity="1"/>
+<text x="420.0" y="299.0" font-size="11.5" fill="#123a5c" text-anchor="middle" font-weight="bold">metadata/*.sts.xml</text>
+<rect x="590.0" y="274.0" width="300.0" height="40.0" rx="8" fill="#ffffff" stroke="#e1e8ef" stroke-width="1" opacity="1"/>
+<text x="740.0" y="299.0" font-size="11.5" fill="#1f2a37" text-anchor="middle" font-weight="normal">loading、P0/P1/P2、HQ%</text>
+<line x1="252.0" y1="294.0" x2="290.1" y2="294.0" stroke="#c9d4df" stroke-width="1.6"/><polygon points="296.0,294.0 289.0,291.1 289.0,296.9" fill="#c9d4df"/>
+<line x1="542.0" y1="294.0" x2="580.0" y2="294.0" stroke="#c9d4df" stroke-width="1.6"/><polygon points="586.0,294.0 579.0,291.1 579.0,296.9" fill="#c9d4df"/>
+<rect x="60.0" y="332.0" width="190.0" height="40.0" rx="8" fill="#f4f7fa" stroke="#e1e8ef" stroke-width="1" opacity="1"/>
+<text x="155.0" y="357.0" font-size="11.5" fill="#8a99a8" text-anchor="middle" font-weight="normal">SMRT Link</text>
+<rect x="300.0" y="332.0" width="240.0" height="40.0" rx="8" fill="#eef4fa" stroke="#c3d3e2" stroke-width="1" opacity="1"/>
+<text x="420.0" y="357.0" font-size="11.5" fill="#123a5c" text-anchor="middle" font-weight="bold">statistics/*.json</text>
+<rect x="590.0" y="332.0" width="300.0" height="40.0" rx="8" fill="#ffffff" stroke="#e1e8ef" stroke-width="1" opacity="1"/>
+<text x="740.0" y="357.0" font-size="11.5" fill="#1f2a37" text-anchor="middle" font-weight="normal">甲基化统计报告</text>
+<line x1="252.0" y1="352.0" x2="290.1" y2="352.0" stroke="#c9d4df" stroke-width="1.6"/><polygon points="296.0,352.0 289.0,349.1 289.0,354.9" fill="#c9d4df"/>
+<line x1="542.0" y1="352.0" x2="580.0" y2="352.0" stroke="#c9d4df" stroke-width="1.6"/><polygon points="586.0,352.0 579.0,349.1 579.0,354.9" fill="#c9d4df"/>
+<rect x="60.0" y="390.0" width="190.0" height="40.0" rx="8" fill="#f4f7fa" stroke="#e1e8ef" stroke-width="1" opacity="1"/>
+<text x="155.0" y="415.0" font-size="11.5" fill="#8a99a8" text-anchor="middle" font-weight="normal">pbindex</text>
+<rect x="300.0" y="390.0" width="240.0" height="40.0" rx="8" fill="#eef4fa" stroke="#c3d3e2" stroke-width="1" opacity="1"/>
+<text x="420.0" y="415.0" font-size="11.5" fill="#123a5c" text-anchor="middle" font-weight="bold">*.bam.pbi</text>
+<rect x="590.0" y="390.0" width="300.0" height="40.0" rx="8" fill="#ffffff" stroke="#e1e8ef" stroke-width="1" opacity="1"/>
+<text x="740.0" y="415.0" font-size="11.5" fill="#1f2a37" text-anchor="middle" font-weight="normal">按 read 快速检索</text>
+<line x1="252.0" y1="410.0" x2="290.1" y2="410.0" stroke="#c9d4df" stroke-width="1.6"/><polygon points="296.0,410.0 289.0,407.1 289.0,412.9" fill="#c9d4df"/>
+<line x1="542.0" y1="410.0" x2="580.0" y2="410.0" stroke="#c9d4df" stroke-width="1.6"/><polygon points="586.0,410.0 579.0,407.1 579.0,412.9" fill="#c9d4df"/>
+<text x="480.0" y="470.0" font-size="12" fill="#8a99a8" text-anchor="middle" font-weight="normal">同名文件在不同 SMRT Link 版本里位置可能不同；以 *.sts.xml 为准找运行元数据。</text>
+</svg>

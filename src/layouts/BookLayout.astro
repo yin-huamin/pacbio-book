@@ -1,0 +1,211 @@
+---
+import '../styles/book.css';
+import { BOOK } from '../data/site';
+
+interface Chapter {
+  id: string;
+  label: string;
+  name: string;
+}
+interface Heading {
+  depth: number;
+  slug: string;
+  text: string;
+}
+
+interface Props {
+  title?: string;
+  chapters: Chapter[];
+  currentId?: string;
+  headings?: Heading[];
+  prev?: Chapter | null;
+  next?: Chapter | null;
+}
+
+const { title, chapters, currentId, headings = [], prev = null, next = null } = Astro.props;
+const B = import.meta.env.BASE_URL;
+const pageTitle = title ? `${title} · ${BOOK.title}` : BOOK.title;
+const subs = headings.filter((h) => h.depth === 2);
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={BOOK.description} />
+    <link rel="icon" href={`${B}favicon.svg`} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={BOOK.description} />
+    <meta property="og:type" content="website" />
+    {import.meta.env.PROD && <link rel="stylesheet" href={`${B}pagefind/pagefind-ui.css`} />}
+  </head>
+  <body id="top">
+    <header class="toolbar">
+      <a class="brand" href={B}>{BOOK.title}</a>
+      <span class="updated">最后更新 {BOOK.updated}</span>
+      <div class="tools">
+        {import.meta.env.PROD && <button id="search-open" type="button">搜索</button>}
+        <button id="nav-open" type="button">目录</button>
+      </div>
+    </header>
+
+    <div class="overlay" id="overlay"></div>
+
+    <div class="shell">
+      <aside class="sidebar" id="sidebar">
+        <ol class="tree">
+          {
+            chapters.map((chapter) => (
+              <li class:list={[{ current: chapter.id === currentId }]}>
+                <a href={`${B}${chapter.id}/`}>
+                  {chapter.label} {chapter.name}
+                </a>
+                {chapter.id === currentId && subs.length > 0 && (
+                  <ul class="sub">
+                    {subs.map((heading) => (
+                      <li>
+                        <a href={`#${heading.slug}`}>{heading.text}</a>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </li>
+            ))
+          }
+        </ol>
+      </aside>
+
+      <main class="content">
+        <slot />
+        {
+          (prev || next) && (
+            <nav class="pager">
+              {prev ? (
+                <a href={`${B}${prev.id}/`}>
+                  <span class="dir">上一章</span>
+                  {prev.label} {prev.name}
+                </a>
+              ) : (
+                <span />
+              )}
+              {next ? (
+                <a class="next" href={`${B}${next.id}/`}>
+                  <span class="dir">下一章</span>
+                  {next.label} {next.name}
+                </a>
+              ) : (
+                <span />
+              )}
+            </nav>
+          )
+        }
+      </main>
+    </div>
+
+    <footer class="footer">
+      <span>© {new Date().getFullYear()} {BOOK.author}</span>
+      <a href={BOOK.home}>返回个人主页</a>
+      <a href={BOOK.github}>GitHub</a>
+    </footer>
+
+    <a class="to-top" href="#top" aria-label="回到顶部">↑</a>
+
+    <dialog id="search-dialog">
+      <div id="search-inner">
+        <button id="search-close" type="button" aria-label="关闭">×</button>
+        <h2>搜索全书</h2>
+        <div id="search"></div>
+      </div>
+    </dialog>
+
+    <script>
+      const sidebar = document.getElementById('sidebar');
+      const overlay = document.getElementById('overlay');
+      const navBtn = document.getElementById('nav-open');
+      const closeNav = () => {
+        sidebar?.classList.remove('open');
+        overlay?.classList.remove('open');
+      };
+      navBtn?.addEventListener('click', () => {
+        sidebar?.classList.toggle('open');
+        overlay?.classList.toggle('open');
+      });
+      overlay?.addEventListener('click', closeNav);
+
+      const dialog = document.getElementById('search-dialog') as HTMLDialogElement | null;
+      const openBtn = document.getElementById('search-open');
+      let searchReady = false;
+
+      const ensureSearch = async () => {
+        if (!dialog) return;
+        const w = window as unknown as { PagefindUI?: new (opts: Record<string, unknown>) => unknown };
+        if (!w.PagefindUI) {
+          await new Promise<void>((resolve, reject) => {
+            const script = document.createElement('script');
+            script.src = `${import.meta.env.BASE_URL}pagefind/pagefind-ui.js`;
+            script.onload = () => resolve();
+            script.onerror = () => reject(new Error('pagefind load failed'));
+            document.head.appendChild(script);
+          });
+        }
+        if (!searchReady && w.PagefindUI) {
+          new w.PagefindUI({
+            element: '#search',
+            showSubResults: true,
+            translations: {
+              placeholder: '搜索全书内容',
+              zero_results: '没有找到「[SEARCH_TERM]」',
+              many_results: '找到 [COUNT] 条结果',
+              one_result: '找到 1 条结果',
+            },
+          });
+          searchReady = true;
+        }
+      };
+
+      const openSearch = async () => {
+        if (!dialog) return;
+        dialog.showModal();
+        try {
+          await ensureSearch();
+          document.querySelector<HTMLInputElement>('#search input')?.focus();
+        } catch {
+          /* dev mode has no pagefind index; ignore */
+        }
+      };
+
+      openBtn?.addEventListener('click', openSearch);
+      document.getElementById('search-close')?.addEventListener('click', () => dialog?.close());
+      dialog?.addEventListener('click', (event) => {
+        if (event.target === dialog) dialog.close();
+      });
+
+      // highlight the section currently in view
+      const links = Array.from(document.querySelectorAll<HTMLAnchorElement>('.tree .sub a'));
+      const targets = links
+        .map((link) => {
+          const id = decodeURIComponent(link.hash.slice(1));
+          const el = id ? document.getElementById(id) : null;
+          return el ? { el, link } : null;
+        })
+        .filter((item): item is { el: HTMLElement; link: HTMLAnchorElement } => item !== null);
+
+      if (targets.length > 0 && 'IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            for (const entry of entries) {
+              if (!entry.isIntersecting) continue;
+              links.forEach((link) => link.classList.remove('active'));
+              const hit = targets.find((item) => item.el === entry.target);
+              hit?.link.classList.add('active');
+            }
+          },
+          { rootMargin: '-72px 0px -70% 0px' },
+        );
+        targets.forEach((item) => observer.observe(item.el));
+      }
+    </script>
+  </body>
+</html>
