@@ -17,10 +17,16 @@ npm run preview  # 预览构建产物（搜索可用）
 
 ## 内容
 
-- 章节 Markdown：`src/content/book/*.md`
-- 配图：`public/figures/`
-- 章节由 `tools/build-content.py` 从主仓库的 `03_blog/PACBIO学习手册/src/` 生成，
-  不要直接手改 `src/content/book/`。
+**内容源就是这个仓库的 `src/content/book/`，直接改。**
+
+- 章节 Markdown：`src/content/book/*.md`（`intro.md`、`ch01.md`…`ch12.md`、`appendix.md`）
+- 配图：`public/figures/`，正文里写 `/pacbio-book/figures/<文件名>`（注意带 `/pacbio-book/` 前缀）
+- 每篇 front matter 四个字段：`order`（侧栏顺序，也决定上一页/下一页）、`label`（如「第 1 章」）、`name`（章名）、`updated`（章节页显示的「最后修改」日期）
+- 正文从 `##` 开始，**不要写 `#` 一级标题**（大标题来自 front matter，重复会出现两个标题）
+- 新增章节：复制一份改文件名，给一个不重复的 `order`（导读 0、第 1–12 章 1–12、附录 13），会自动出现在侧栏和上下章里
+- 改完 `git add -A && git commit -m "..." && git push origin main`，GitHub Actions 自动部署
+
+`tools/build-content.py` 是**一次性迁移脚本**（2026-11-29 把主站 `03_blog/` 的旧稿转成初版章节用的），保留作历史记录，**不要再运行**——它会整体覆盖 `src/content/book/` 和 `public/figures/`，手改的内容会丢。
 
 ## 部署
 

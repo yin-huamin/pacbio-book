@@ -1,3 +1,8 @@
+# ⚠️ 一次性迁移脚本（2026-11-29 使用），请勿再运行。
+# 它会用主站仓库 03_blog/PACBIO学习手册/src/ 的旧稿覆盖本仓库的
+# src/content/book/ 与 public/figures/，直接手改的内容会被冲掉。
+# 现在的内容源是 src/content/book/ 本身。
+
 import pathlib
 import re
 import shutil
