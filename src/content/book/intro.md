@@ -2,7 +2,7 @@
 order: 0
 label: "导读"
 name: "这本书怎么用"
-updated: "2026-11-29"
+updated: "2026-12-01"
 ---
 
 ## 写给谁
@@ -27,7 +27,10 @@ updated: "2026-11-29"
 3. **测序** —— SMRT cell 上机，聚合酶在 ZMW 里实时合成，仪器记录荧光信号并做碱基识别。
 4. **分析** —— 比对、变异、组装；或者——本手册后半部分的重点——从动力学信号里 call 甲基化。
 
-![图 1 全书地图：提 DNA → 建库 → 测序 → 分析，以及每一步的主要产出](/pacbio-book/figures/fig01.svg)
+<figure>
+  <img src="/pacbio-book/figures/fig01.svg" alt="全书地图" />
+  <figcaption>图 1　全书地图：提 DNA → 建库 → 测序 → 分析，以及每一步的主要产出</figcaption>
+</figure>
 
 | 步骤 | 关键动作 | 主要产出 | 最常见的坑 |
 |---|---|---|---|
